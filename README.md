@@ -4,7 +4,7 @@ Web luyện tiếng Anh cho SAP Technical Consultant và ABAP Developer, tập t
 
 Đây là một dự án vibe coding: tôi mô tả nhu cầu, dùng thử và phản hồi, còn code do AI (Claude Code) viết. Repo này giới thiệu chức năng và chứa các bài từ mới hằng ngày trong folder [chunk](chunk/README.md). Source code không nằm ở đây.
 
-![Trang Hôm nay](images/home.png)
+![Trang Hôm nay](https://thinhhoang0108.github.io/SAP-English-Coach/images/home.png)
 
 ## Các chức năng
 
@@ -25,39 +25,39 @@ Web luyện tiếng Anh cho SAP Technical Consultant và ABAP Developer, tập t
 
 Mỗi giai đoạn có mục tiêu dạng "Tôi có thể…", ví dụ tham gia stand-up hoặc giải thích một lỗi code. Nghỉ vài hôm thì bài đợi, không dồn lại.
 
-![Trang Lộ trình](images/roadmap.png)
+![Trang Lộ trình](https://thinhhoang0108.github.io/SAP-English-Coach/images/roadmap.png)
 
 ### Hội thoại với AI
 
 Người học chọn tình huống và trình độ (B1, B2, C1) rồi nói vào micro. AI hỏi tiếp theo đúng câu trả lời, sửa lỗi ngay dưới từng câu và chấm điểm cuối buổi. Có thể ẩn chữ để luyện nghe.
 
-![Trang Hội thoại](images/talk.png)
+![Trang Hội thoại](https://thinhhoang0108.github.io/SAP-English-Coach/images/talk.png)
 
 ### Nói trôi chảy
 
 Cùng một chủ đề nói ba lần: 2:00, 1:30 rồi 1:00. Máy đếm tốc độ nói và số chỗ ngừng dài của từng vòng.
 
-![Trang Nói trôi chảy](images/speak.png)
+![Trang Nói trôi chảy](https://thinhhoang0108.github.io/SAP-English-Coach/images/speak.png)
 
 ### Luyện nghe
 
 Các cảnh lấy từ công việc SAP: phân loại lỗi trước go-live, interface bị lỗi, báo cáo chạy chậm, lập kế hoạch cutover.
 
-![Trang Luyện nghe](images/listen.png)
+![Trang Luyện nghe](https://thinhhoang0108.github.io/SAP-English-Coach/images/listen.png)
 
 ### Phát âm
 
 Có bài riêng cho lỗi người Việt hay gặp (/θ/, /ʃ/, âm cuối) và cho thuật ngữ SAP.
 
-![Trang Phát âm](images/sound.png)
+![Trang Phát âm](https://thinhhoang0108.github.io/SAP-English-Coach/images/sound.png)
 
 ### Từ mới
 
 Mỗi bài có 5 bước: nghe hội thoại, học 8 cụm từ, nhớ lại, đóng vai một người trong hội thoại, tự đặt câu. Học hết bài có sẵn thì AI soạn bài tiếp theo, hoặc thêm bài của mình bằng file Markdown.
 
-![Nghe hội thoại của bài từ mới](images/daily.png)
+![Nghe hội thoại của bài từ mới](https://thinhhoang0108.github.io/SAP-English-Coach/images/daily.png)
 
-![Học một chunk trong câu](images/daily-chunk.png)
+![Học một chunk trong câu](https://thinhhoang0108.github.io/SAP-English-Coach/images/daily-chunk.png)
 
 ## Một buổi học
 
