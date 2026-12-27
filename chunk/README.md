@@ -69,5 +69,6 @@ Mỗi file là một bài học của trang Từ mới. Học theo cụm từ (c
 | Day | Bài | Từ và cụm từ | Mẫu câu |
 |---|---|---|---|
 | [54](day-54.md) | Saying no to extra work | last-minute, have a lot on, squeeze in, take on, put off | 3 |
+| [55](day-55.md) | When your mind goes blank | go blank, rephrase, start over, the opposite of, the short version | 3 |
 
 Day 19 chưa có nội dung. Câu trả lời phỏng vấn cá nhân của Day 6 đến 23 không đăng ở đây.
