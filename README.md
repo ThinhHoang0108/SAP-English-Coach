@@ -6,7 +6,17 @@ Web luyện tiếng Anh cho SAP Technical Consultant và ABAP Developer, tập t
 
 ![Trang Hôm nay](https://thinhhoang0108.github.io/SAP-English-Coach/images/home.png)
 
-## Mới trong bản 27/12/2026
+## Mới trong bản 28/12/2026
+
+Bản này giúp bắt đầu dễ hơn và làm xong buổi học, kể cả hôm mệt.
+
+- **[Nói theo](#nói-theo)**: nói cùng lúc với giọng đọc theo hội thoại của bài từ mới, không phải tự nghĩ câu.
+- **Buổi "Ngắn nhất", khoảng 5 phút**: chỉ một bước Nói theo. Buổi trước bỏ dở thì hôm sau web chọn sẵn buổi này.
+- **Thẻ ôn có câu với chỗ trống**, để biết đang hỏi cụm nào, và có phiên âm Anh, Mỹ. Ôn từ 5 thẻ trở lên thì dừng lúc nào cũng được.
+- **Bật câu** dùng được với hội thoại của từng bài.
+- Bài mới: [Day 56](chunk/day-56.md), xử lý khi người ta nói quá nhanh.
+
+## Bản 27/12/2026
 
 Bản này thêm phần chuẩn bị phỏng vấn, nhắm vào ba chỗ khó khi trả lời bằng tiếng Anh.
 
@@ -22,7 +32,7 @@ Lộ trình phỏng vấn 6 tuần xếp các phần này vào từng ngày.
 
 | Trang | Dùng để |
 |---|---|
-| Hôm nay | Bắt đầu buổi học, web dẫn từng bước. Có ba độ dài để chọn theo ngày bận hay rảnh |
+| Hôm nay | Bắt đầu buổi học, web dẫn từng bước. Có bốn độ dài để chọn, ngắn nhất 5 phút |
 | Lộ trình | 6 tuần chuẩn bị phỏng vấn, hoặc 12 tuần tiếng Anh giao tiếp trong công việc. Mỗi ngày 30–45 phút |
 | Phỏng vấn | Soạn câu trả lời của chính mình, tập đến khi nói được mà không nhìn, rồi để AI hỏi xoáy |
 | Bật câu | Nhìn tiếng Việt, nói ngay tiếng Anh. Máy đo mấy giây mới mở miệng |
@@ -33,6 +43,7 @@ Lộ trình phỏng vấn 6 tuần xếp các phần này vào từng ngày.
 | Luyện viết | Viết email, ticket, tin nhắn. AI sửa và giải thích bằng tiếng Việt |
 | Phát âm | Chấm từng từ và từng âm, chỉ cách sửa |
 | Từ mới | Mỗi ngày một bài khoảng 15 phút, học theo cụm từ trong câu |
+| Nói theo | Nghe một câu, nói cùng lúc với giọng đọc, rồi nói một mình |
 | Bài mẫu | 16 tình huống có bài mẫu và 45 câu luyện âm |
 | Ôn tập | Thẻ ôn làm từ chính lỗi sai và từ mới của người học |
 
@@ -95,6 +106,12 @@ Mỗi bài có 5 bước: nghe hội thoại, học 8 cụm từ, nhớ lại, �
 
 ![Học một chunk trong câu](https://thinhhoang0108.github.io/SAP-English-Coach/images/daily-chunk.png)
 
+### Nói theo
+
+Lấy hội thoại của bài từ mới, chia thành câu ngắn. Mỗi câu nghe một lần, nói cùng lúc với giọng đọc hai lần, rồi micro tự mở để nói một mình. Máy chép lại và chỉ ra từ nào nghe khác. Hai lượt đầu có giọng chậm, từ lượt thứ tư không hiện chữ.
+
+![Trang Nói theo](https://thinhhoang0108.github.io/SAP-English-Coach/images/shadow.png)
+
 ## Một buổi học
 
 1. Khởi động: nói đáp án của các thẻ ôn đến hạn rồi mới lật thẻ.
@@ -143,6 +160,7 @@ Thẻ ôn lặp lại sau 1, 3, 7, 16 và 35 ngày.
 
 ## Nghiên cứu đứng sau các phần mới
 
+- **Nói theo**: [Hashizaki, Sekiyama, Xing và Wakita (2025)](https://jalt-publications.org/sites/default/files/pdf-article/jj47.1-art1.pdf) theo dõi 30 sinh viên Nhật qua 11 buổi. Ai nói theo nhiều lượt hơn thì nghe hiểu và nhớ cụm từ tốt hơn. Nghiên cứu không có nhóm đối chứng, nên chưa chắc tiến bộ hoàn toàn nhờ cách này.
 - **Luyện tai**: [Uchihara, Karas và Thomson (2025)](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/high-variability-phonetic-training-hvpt-a-metaanalysis-of-l2-perceptual-training-studies/6ABB8C1F32D88D53EA8D05A4565E76F6) gộp 79 nghiên cứu về nghe phân biệt âm với nhiều giọng đọc. Người học nghe tốt hơn rõ (g = 0,92 so với trước khi luyện) và giữ được sau đó.
 - **Bật câu**: [Steinel, Hulstijn và Steinel (2007)](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/second-language-idiom-learning-in-a-pairedassociate-paradigm-effects-of-direction-of-learning-direction-of-testing-idiom-imageability-and-idiom-transparency/0737B52D9F3AAEED194A6AE6E845EB3A) thử với 129 sinh viên Hà Lan: học theo chiều tiếng mẹ đẻ sang tiếng Anh giúp tự nói ra được thành ngữ. Chưa tìm thấy nghiên cứu nào thử đúng dạng bài có bấm giờ như ở đây.
 - **Câu trả lời soạn trước**: [Wray và Fitzpatrick](https://www.degruyterbrill.com/document/doi/10.1075/z.138.11wra) chỉ theo dõi sáu người học, nên mới là gợi ý.
