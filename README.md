@@ -124,7 +124,7 @@ Thẻ ôn lặp lại sau 1, 3, 7, 16 và 35 ngày.
 
 ## Folder chunk
 
-[chunk](chunk/README.md) có 50 bài, 245 từ và 143 mẫu câu, mỗi ngày một file:
+[chunk](chunk/README.md) có 51 bài, 250 từ và 146 mẫu câu, mỗi ngày một file:
 
 - Day 6–23: từ vựng phỏng vấn SAP ABAP (chưa có Day 19)
 - Day 24–38: tiếng Anh trong dự án
@@ -132,6 +132,7 @@ Thẻ ôn lặp lại sau 1, 3, 7, 16 và 35 ngày.
 - Day 54: từ chối việc phát sinh một cách lịch sự
 - [Day 55](chunk/day-55.md): xoay xở khi bí từ giữa buổi phỏng vấn
 - [Day 56](chunk/day-56.md): xử lý khi người ta nói quá nhanh
+- [Day 57](chunk/day-57.md): kể lại một năm làm việc và kế hoạch năm tới
 
 ## Công nghệ
 
