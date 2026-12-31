@@ -6,12 +6,23 @@ Web luyện tiếng Anh cho SAP Technical Consultant và ABAP Developer, tập t
 
 ![Trang Hôm nay](https://thinhhoang0108.github.io/SAP-English-Coach/images/home.png)
 
-## Mới trong bản 28/12/2026
+## Mới trong bản 31/12/2026
+
+Bản này giúp hôm nào bận hoặc mệt vẫn học được một ít, và phần đã học không mất.
+
+- **[Nói theo](#nói-theo) chia thành đoạn 5 câu**, khoảng 2–3 phút. Dừng lúc nào cũng được, lần sau web mở đúng câu kế tiếp.
+- **[File nghe MP3](#file-nghe-mp3)** của từng bài, để nghe và nhại lại lúc đi đường.
+- **Thêm bài bằng một lần bấm**: file bài mới nằm trong thư mục Downloads thì hiện ngay ở trang Hôm nay.
+- **Đỡ phải chờ**: giọng đọc cho đoạn kế tiếp được tạo sẵn từ trang Hôm nay.
+- Bài từ mới học dở thì hôm sau mở lại đúng bước. Thẻ ôn dồn lại nhiều thì mỗi ngày chỉ giao 15 thẻ.
+- Bài mới: [Day 57](chunk/day-57.md), kể lại một năm làm việc và kế hoạch năm tới.
+
+## Bản 28/12/2026
 
 Bản này giúp bắt đầu dễ hơn và làm xong buổi học, kể cả hôm mệt.
 
 - **[Nói theo](#nói-theo)**: nói cùng lúc với giọng đọc theo hội thoại của bài từ mới, không phải tự nghĩ câu.
-- **Buổi "Ngắn nhất", khoảng 5 phút**: chỉ một bước Nói theo. Buổi trước bỏ dở thì hôm sau web chọn sẵn buổi này.
+- **Buổi "Ngắn nhất"**: chỉ một bước Nói theo. Buổi trước bỏ dở thì hôm sau web chọn sẵn buổi này.
 - **Thẻ ôn có câu với chỗ trống**, để biết đang hỏi cụm nào, và có phiên âm Anh, Mỹ. Ôn từ 5 thẻ trở lên thì dừng lúc nào cũng được.
 - **Bật câu** dùng được với hội thoại của từng bài.
 - Bài mới: [Day 56](chunk/day-56.md), xử lý khi người ta nói quá nhanh.
@@ -32,7 +43,7 @@ Lộ trình phỏng vấn 6 tuần xếp các phần này vào từng ngày.
 
 | Trang | Dùng để |
 |---|---|
-| Hôm nay | Bắt đầu buổi học, web dẫn từng bước. Có bốn độ dài để chọn, ngắn nhất 5 phút |
+| Hôm nay | Bắt đầu buổi học, web dẫn từng bước. Có bốn độ dài để chọn, ngắn nhất 3 phút |
 | Lộ trình | 6 tuần chuẩn bị phỏng vấn, hoặc 12 tuần tiếng Anh giao tiếp trong công việc. Mỗi ngày 30–45 phút |
 | Phỏng vấn | Soạn câu trả lời của chính mình, tập đến khi nói được mà không nhìn, rồi để AI hỏi xoáy |
 | Bật câu | Nhìn tiếng Việt, nói ngay tiếng Anh. Máy đo mấy giây mới mở miệng |
@@ -108,9 +119,15 @@ Mỗi bài có 5 bước: nghe hội thoại, học 8 cụm từ, nhớ lại, �
 
 ### Nói theo
 
-Lấy hội thoại của bài từ mới, chia thành câu ngắn. Mỗi câu nghe một lần, nói cùng lúc với giọng đọc hai lần, rồi micro tự mở để nói một mình. Máy chép lại và chỉ ra từ nào nghe khác. Hai lượt đầu có giọng chậm, từ lượt thứ tư không hiện chữ.
+Lấy hội thoại của bài từ mới, chia thành câu ngắn. Mỗi câu nghe một lần, nói cùng lúc với giọng đọc hai lần, rồi micro tự mở để nói một mình. Máy chép lại và chỉ ra từ nào nghe khác. Hai lượt đầu có giọng chậm, từ lượt thứ tư không hiện chữ. Mỗi lần làm một đoạn khoảng 5 câu, câu nào nói rồi được lưu ngay cả khi đóng trang giữa chừng.
 
 ![Trang Nói theo](https://thinhhoang0108.github.io/SAP-English-Coach/images/shadow.png)
+
+### File nghe MP3
+
+Mỗi bài từ mới có hội thoại tạo được một file MP3 để chép vào điện thoại. File gồm bốn phần: nghe cả hội thoại, nghe từng câu hai lần có khoảng lặng để nhại lại, các câu có cụm mới, rồi nghe lại cả hội thoại. Giọng đọc và file đều được tạo trên máy, không gửi nội dung đi đâu.
+
+![Tạo file nghe ở trang Nói theo](https://thinhhoang0108.github.io/SAP-English-Coach/images/track.png)
 
 ## Một buổi học
 
