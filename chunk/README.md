@@ -73,5 +73,6 @@ Mỗi file là một bài học của trang Từ mới. Học theo cụm từ (c
 | [56](day-56.md) | When people speak too fast | slow down, in other words, get the gist, lose track, pass on | 3 |
 | [57](day-57.md) | Looking back on the year | look back on, get the hang of, get better at, pay off, proud of | 3 |
 | [58](day-58.md) | When you don't know the answer | the basic idea, from scratch, get up to speed, off the top of my head, look up | 3 |
+| [59](day-59.md) | When an invoice doesn't match | get paid, on hold, match up, price difference, sort out | 3 |
 
 Day 19 chưa có nội dung. Câu trả lời phỏng vấn cá nhân của Day 6 đến 23 không đăng ở đây.

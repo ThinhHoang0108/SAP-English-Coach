@@ -19,7 +19,7 @@ Phát hành ngày 31/12/2026. Bản này nhắm vào hai chỗ khó nhất khi t
 | Nghe hụt các từ nhỏ | [Nghe nhanh](#nghe-nhanh): nghe, gõ lại, rồi mới xem chữ |
 | Không có 45 phút để phỏng vấn thử | Phỏng vấn ngắn 10 phút: ba câu hỏi, rồi AI hỏi lại câu trả lời yếu nhất |
 
-Bài mới: [Day 58](chunk/day-58.md), trả lời khi bị hỏi thứ mình chưa biết.
+Bài mới: [Day 59](chunk/day-59.md), giải thích vì sao hóa đơn lệch giá và chưa được thanh toán.
 
 ## Bản 31/12/2026
 
@@ -186,7 +186,7 @@ Thẻ ôn lặp lại sau 1, 3, 7, 16 và 35 ngày.
 
 ## Folder chunk
 
-[chunk](chunk/README.md) có 52 bài, 255 từ và 149 mẫu câu, mỗi ngày một file:
+[chunk](chunk/README.md) có 53 bài, 260 từ và 152 mẫu câu, mỗi ngày một file:
 
 - Day 6–23: từ vựng phỏng vấn SAP ABAP (chưa có Day 19)
 - Day 24–38: tiếng Anh trong dự án
@@ -196,6 +196,7 @@ Thẻ ôn lặp lại sau 1, 3, 7, 16 và 35 ngày.
 - [Day 56](chunk/day-56.md): xử lý khi người ta nói quá nhanh
 - [Day 57](chunk/day-57.md): kể lại một năm làm việc và kế hoạch năm tới
 - [Day 58](chunk/day-58.md): trả lời khi bị hỏi thứ mình chưa biết
+- [Day 59](chunk/day-59.md): giải thích vì sao hóa đơn lệch giá và chưa được thanh toán
 
 ## Công nghệ
 
